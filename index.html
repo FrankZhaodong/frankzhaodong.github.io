@@ -1,328 +1,355 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <title>Zhaodong Jiang</title>
-
-    <meta name="author" content="Zhaodong(Frank) Jiang">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frank (Zhaodong) Jiang</title>
+    <meta name="author" content="Frank (Zhaodong) Jiang">
+    <meta name="description" content="Frank (Zhaodong) Jiang — M.S. in Robotics (MSR) student at Carnegie Mellon University researching robot learning, dexterous manipulation, and 3D perception.">
+    <link rel="icon" href="images/favicon/favicon_ghibli.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/favicon/favicon_ghibli.png">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Zhaodong(Frank) Jiang
-                </p>
-                <p>
-		I'm a final year undergraduate student at <a href="https://www.utoronto.ca/">University of Toronto</a>. 
-    I'm working with Prof. <a href="https://www.cs.toronto.edu/~florian/">Florian Shkurti</a> in the Robot Vision & Learning (RVL) lab. 
-    Previously, I was an intern at the Embodied AI team at <a href="https://www.noahlab.com.hk/#/home"> Huawei Noah's Ark Lab Canada </a> 
-    and worked with Prof. <a href="https://www.trailab.utias.utoronto.ca/steven-waslander">Steven Waslander</a> at the Toronto Robotics and AI Lab (TRAIL). 
-    I was also the Tracking Team Lead at UofT's autodrive team <a href="https://www.autodrive.utoronto.ca/">aUToronto</a> for year 2024-2025, where we aim at level 4 autonomous driving.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:zhaodong.jiang@mail.utoronto.ca">Email</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=ISNrsywAAAAJ&hl">Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://www.linkedin.com/in/frank-zhaodong-jiang-04558b261/">LinkedIn</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/FrankZhaodong">Github</a>
-                </p>
-                <p style="color:red"><strong>I am actively seeking a Master's/PhD position in Robotics and Computer Vision in North America for Fall 2026!</strong></p>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%" onmouseout="profile_stop()" onmouseover="profile_start()">
-                <div class="profile-container">
-                  <div class="profile-hover" id='profile_image'>
-                    <img alt="profile photo hover" src="images/profile_ghibli127.png">
-                  </div>
-                  <img alt="profile photo" src="images/profile.jpg">
-                </div>
-                <script type="text/javascript">
-                  function profile_start() {
-                    document.getElementById('profile_image').style.opacity = "1";
-                  }
-
-                  function profile_stop() {
-                    document.getElementById('profile_image').style.opacity = "0";
-                  }
-                  profile_stop()
-                </script>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Research Interest</h2>
-                <p>
-                  I'm interested in building robots that can reason and interact intelligently in dynamic real-world environments. My past work has focused on robot learning and perception, and I'm always excited to explore new techniques that can push robotics closer to this goal🦾.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Publications (* denotes equal contribution)</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-
-    <tr onmouseout="unpose_stop()" onmouseover="unpose_start()">
-    <!-- <tr onmouseout="unpose_stop()" onmouseover="unpose_start()"  bgcolor="#ffffd0"> -->
-    <!-- <tr> -->
-      <td style="padding:16px;width:20%;vertical-align:middle">
-        <div class="one">
-          <!-- <div class="two" id='unpose_image'><video  width=100% height=100% muted autoplay loop>
-          <source src="images/unpose.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-
-          </video></div> -->
-          <div class="two" id='unpose_image'>
-					  <!-- <img src='images/unpose_overview.png' width=100%> -->
-					  <img src='images/unpose.jpg' width=100%>
-					</div>
-          <img src='images/unpose_overview.png' width="160">
+    <!-- ==================== STICKY TOP NAV ==================== -->
+    <header class="top-nav">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#top">Frank Jiang</a>
+        <div class="nav-right">
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#publications">Publications</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+          </nav>
+          <button class="theme-toggle" id="theme_toggle" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light/dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
         </div>
-        <script type="text/javascript">
-          function unpose_start() {
-            document.getElementById('unpose_image').style.opacity = "1";
-          }
+      </div>
+    </header>
 
-          function unpose_stop() {
-            document.getElementById('unpose_image').style.opacity = "0";
-          }
-          unpose_stop()
-        </script>
-      </td>
-      <td style="padding:8px;width:80%;vertical-align:middle">
-        <a href="https://frankzhaodong.github.io/UnPose/">
-          <span class="papertitle">UnPose: Uncertainty-Guided Diffusion Priors for Zero-Shot Pose Estimation</span>
-        </a>
-        <br>
-        <strong>Zhaodong Jiang</strong>,
-        <a href="https://sinashish.github.io/">Ashish Sinha</a>,
-        <a href="https://scholar.google.com/citations?user=SkzzXSYAAAAJ&hl=en">Tongtong Cao</a>,
-        <a href="https://scholar.google.com/citations?user=P4Rp5uAAAAAJ&hl=en">Yuan Ren</a>,
-        <a href="https://scholar.google.ca/citations?user=-rCulKwAAAAJ&hl=en">Bingbing Liu</a>,
-        <a href="https://binbin-xu.github.io/">Binbin Xu</a>
-        <br>
-        <em>Conference on Robot Learning (CoRL)</em>, 2025
-        <br>
-        <a href="https://frankzhaodong.github.io/UnPose/">project page</a>
-        /
-        <a href="https://arxiv.org/abs/2508.15972v1">arXiv</a>
-        <p></p>
-        <p>
-		We present a new model-free pose estimation framework by leveraging uncertainty-guided refinement to integrate new observations with diffusion priors. By formulating object model as an incremental optimizing factor graph, we achieve globally consistent reconstructions and significantly improve both 6D pose accuracy and 3D reconstruction quality over prior methods.
-        </p>
-      </td>
-    </tr>
+    <main id="top" class="container">
+      <!-- ==================== HERO ==================== -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-text">
+          <h1 class="hero-name">Frank (Zhaodong) Jiang</h1>
+          <p class="hero-bio">
+            I am an M.S. in Robotics (MSR) student at the
+            <a href="https://www.ri.cmu.edu/">Robotics Institute, Carnegie Mellon University</a>.
+            I received my B.A.Sc. in Engineering Science (Robotics Major) from the
+            <a href="https://www.utoronto.ca/">University of Toronto</a> in 2026, where I completed
+            my undergraduate thesis with Prof. <a href="https://www.cs.toronto.edu/~florian/">Florian Shkurti</a>
+            in the Robot Vision &amp; Learning (RVL) Lab.
+          </p>
+          <p class="hero-bio">
+            Previously, I was a Dexterous Manipulation Intern at Sharpa Robotics (Fall 2026),
+            an Embodied AI Research Intern at <a href="https://www.noahlab.com.hk/#/home">Huawei Noah's Ark Lab Canada</a>
+            (2024&ndash;2025), and a summer researcher with Prof.
+            <a href="https://www.trailab.utias.utoronto.ca/steven-waslander">Steven Waslander</a>
+            at the Toronto Robotics and AI Lab (TRAIL). I also led the Perception Tracking Team at
+            UofT's autonomous driving team, <a href="https://www.autodrive.utoronto.ca/">aUToronto</a> (2024&ndash;2025).
+          </p>
 
-    <tr onmouseout="hippo_stop()" onmouseover="hippo_start()">
-      <td style="padding:16px;width:20%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='hippo_image'>
-					  <img src='images/hippo.gif' width=100%>
-					</div>
-          <img src='images/hippo_overview.png' width=100%>
-        </div>
-        <script type="text/javascript">
-          function hippo_start() {
-            document.getElementById('hippo_image').style.opacity = "1";
-          }
-
-          function hippo_stop() {
-            document.getElementById('hippo_image').style.opacity = "0";
-          }
-          hippo_stop()
-        </script>
-      </td>
-      <td style="padding:8px;width:80%;vertical-align:middle">
-        <a href="https://hippope.github.io/">
-			<span class="papertitle">Hippo: Harnessing image-to-3d priors for model-free zero-shot 6d pose estimation</span>
-        </a>
-        <br>
-				<a href="https://yorklyb.github.io/">Yibo Liu*</a>, 
-				<strong>Zhaodong Jiang*</strong>,
-				<a href="https://binbin-xu.github.io/">Binbin Xu</a>,
-        <a href="https://guilewu.github.io/">Guile Wu</a>,
-        <a href="https://scholar.google.com/citations?user=P4Rp5uAAAAAJ&hl=en">Yuan Ren</a>,
-        <a href="https://scholar.google.com/citations?user=SkzzXSYAAAAJ&hl=en">Tongtong Cao</a>,
-        <a href="https://scholar.google.ca/citations?user=-rCulKwAAAAJ&hl=en">Bingbing Liu</a>,
-        <a href="https://www.linkedin.com/in/rhyang6/?originalSubdomain=ca">Rui Heng Yang</a>,
-        <a href="https://aras62.github.io/">Amir Rasouli</a>,
-        <a href="https://www.yorku.ca/jjshan/PROF_SHAN.html">Jinjun Shan</a>
-				<br>
-        <em>IEEE Robotics and Automation Letters (RA-L)</em>, 2025 (ICRA 2026 presentation)
-        <!-- <em>IEEE Robotics and Automation Letters, 2025 (ICRA 2026 presentation)</em>, 2025 &nbsp <font color="red"><strong>(Oral Presentation)</strong></font> -->
-        <br>
-        <a href="https://hippope.github.io/">project page</a>
-        /
-        <a href="https://arxiv.org/pdf/2502.10606">arXiv</a>
-        <p></p>
-        <p>
-				We propose HIPPo, a model-free framework that generates and refines 3D object meshes from a single image, enabling instant zero-shot 6D pose estimation for robotics
-        </p>
-      </td>
-    </tr>
-
-
-
-          </tbody></table>
-
-          
-					<table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr>
-              <td>
-                <h2>Ongoing Project</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr onmouseout="granular_stop()" onmouseover="granular_start()">
-          <td style="padding:16px;width:20%;vertical-align:middle">
-            <div class="one">
-              <!-- <div class="two" id='granular_video'><video  width=100% height=100% muted autoplay loop>
-              <source src="images/granular.mp4" type="video/mp4">
-              Your browser does not support the video tag.
-              </video></div> -->
-              <div class="two" id='granular_video'>
-                <img src='images/granular.gif' width=100%>
-              </div>
-              <img src='images/granular.png' width=100%>
-            </div>
-            <script type="text/javascript">
-              function granular_start() {
-                document.getElementById('granular_video').style.opacity = "1";
-              }
-
-              function granular_stop() {
-                document.getElementById('granular_video').style.opacity = "0";
-              }
-              granular_stop()
-            </script>
-          </td>
-          <td style="padding:8px;width:80%;vertical-align:middle">
-            <a href="https://half-potato.gitlab.io/posts/ever/">
-          <span class="papertitle">Granular Object Manipulation Benchmark</span>
+          <div class="social-row">
+            <a class="pill-link" href="mailto:frankj@andrew.cmu.edu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              Email
             </a>
-            <br>
-            <strong>Zhaodong Jiang</strong>, 
-            <a href="https://www.cs.toronto.edu/~florian/">Florian Shkurti</a>
-            <br>
-            <em>Thesis</em>
-            <br>
-            <a href="https://github.com/rvl-lab-utoronto/Granular_material_benchmark">code</a>
-            <!-- /
-            <a href="https://arxiv.org/abs/2410.01804">arXiv</a> -->
-            <p></p>
-            <p>
-            Stay tuned! We are developing a benchmark pipeline and dataset for granular object manipulation tasks in Mujoco, and we will benchmark state-of-the-art diffusion-based methods and VLA models on these tasks.
-            </p>
-          </td>
-        </tr>
-           
-            <!-- <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #fcb97d;">
-								 <h2>Micropapers</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="https://arxiv.org/abs/2112.11687">Squareplus: A Softplus-Like Algebraic Rectifier</a>
-                <br>
-                <a href="https://arxiv.org/abs/2010.09714">A Convenient Generalization of Schlick's Bias and Gain Functions</a>
-                <br>
-                <a href="https://arxiv.org/abs/1704.07483">Continuously Differentiable Exponential Linear Units</a>
-                <br>
-                <a href="https://jonbarron.info/data/cvpr2023_llm_workshop_annotated.pdf">Scholars & Big Models: How Can Academics Adapt?</a>
-              </td>
-            </tr>
+            <a class="pill-link" href="https://scholar.google.com/citations?user=ISNrsywAAAAJ&hl">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Google Scholar
+            </a>
+            <a class="pill-link" href="https://www.linkedin.com/in/frank-zhaodong-jiang-04558b261/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="pill-link" href="https://github.com/FrankZhaodong">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
 
+        <div class="hero-photo">
+          <div class="profile-container" id="profile_container" role="button" tabindex="0" aria-label="Toggle illustrated avatar" aria-pressed="false">
+            <div class="profile-hover">
+              <img alt="Illustrated avatar of Frank Jiang" src="images/profile_ghibli127.png">
+            </div>
+            <img alt="Portrait of Frank Jiang" src="images/profile.jpg">
+          </div>
+        </div>
+      </section>
 
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #aaba9e;">
-								 <h2>Recorded Talks</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="https://www.youtube.com/watch?v=hFlF33JZbA0">Radiance Fields and the Future of Generative Media, 2025</a><br>				  
-                <a href="https://www.youtube.com/watch?v=h9vq_65eDas">View Dependent Podcast, 2024</a><br>
-                <a href="https://www.youtube.com/watch?v=4tDhYsFuEqo">Bay Area Robotics Symposium, 2023
-</a><br>
-                <a href="https://youtu.be/TvWkwDYtBP4?t=7604">EGSR Keynote, 2021</a><br>
-				<a href="https://www.youtube.com/watch?v=nRyOzHpcr4Q">TUM AI Lecture Series, 2020</a><br>
-				<a href="https://www.youtube.com/watch?v=HfJpQCBTqZs">Vision & Graphics Seminar at MIT, 2020</a>
-              </td>
-            </tr>
+      <!-- ==================== PUBLICATIONS ==================== -->
+      <section id="publications" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Publications</h2>
+          <span class="section-note">* denotes equal contribution</span>
+        </div>
+        <div class="pub-list">
+          <article class="pub-card">
+            <div class="pub-media contain">
+              <img src="images/unpose_overview.png" alt="UnPose overview">
+              <div class="pub-media-hover">
+                <img src="images/unpose.jpg" alt="UnPose qualitative result">
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta-top">
+                <span class="venue-badge">CoRL 2025</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://frankzhaodong.github.io/UnPose/">
+                  UnPose: Uncertainty-Guided Diffusion Priors for Zero-Shot Pose Estimation
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Zhaodong Jiang</strong>,
+                <a href="https://sinashish.github.io/">Ashish Sinha</a>,
+                <a href="https://scholar.google.com/citations?user=SkzzXSYAAAAJ&hl=en">Tongtong Cao</a>,
+                <a href="https://scholar.google.com/citations?user=P4Rp5uAAAAAJ&hl=en">Yuan Ren</a>,
+                <a href="https://scholar.google.ca/citations?user=-rCulKwAAAAJ&hl=en">Bingbing Liu</a>,
+                <a href="https://binbin-xu.github.io/">Binbin Xu</a>
+              </p>
+              <p class="pub-desc">
+                A model-free pose estimation framework leveraging uncertainty-guided refinement to fuse new
+                observations with diffusion priors via an incremental optimizing factor graph, improving both
+                6D pose accuracy and 3D reconstruction quality.
+              </p>
+              <div class="pub-links">
+                <a class="mini-link" href="https://frankzhaodong.github.io/UnPose/">Project Page</a>
+                <a class="mini-link" href="https://arxiv.org/abs/2508.15972v1">arXiv</a>
+              </div>
+            </div>
+          </article>
 
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #c6b89e;">
-								 <h2>Academic Service</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="https://iccv.thecvf.com/">Lead Area Chair, ICCV 2025</a>
-                <br>
-                <a href="https://cvpr.thecvf.com/Conferences/2025/Organizers">Lead Area Chair, CVPR 2025</a>
-                <br>
-                <a href="https://cvpr.thecvf.com/Conferences/2024/Organizers">Area Chair, CVPR 2024</a>
-                <br>
-                <a href="https://cvpr2023.thecvf.com/Conferences/2023/Organizers">Demo Chair, CVPR 2023</a>
-                <br>
-                <a href="https://cvpr2022.thecvf.com/area-chairs">Area Chair, CVPR 2022</a>
-                <br>
-                <a href="http://cvpr2021.thecvf.com/area-chairs">Area Chair & Award Committee Member, CVPR 2021</a>
-                <br>
-                <a href="http://cvpr2019.thecvf.com/area_chairs">Area Chair, CVPR 2019</a>
-                <br>
-                <a href="http://cvpr2018.thecvf.com/organizers/area_chairs">Area Chair, CVPR 2018</a>
-              </td>
-            </tr>
-						
-						
-           
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #edd892;">
-								 <h2>Teaching</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="http://inst.eecs.berkeley.edu/~cs188/sp11/announcements.html">Graduate Student Instructor, CS188 Spring 2011</a>
-                <br>
-                <a href="http://inst.eecs.berkeley.edu/~cs188/fa10/announcements.html">Graduate Student Instructor, CS188 Fall 2010</a>
-                <br>
-                <a href="http://aima.cs.berkeley.edu/">Figures, "Artificial Intelligence: A Modern Approach", 3rd Edition</a>
-              </td>
-            </tr> -->
-            
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
+          <article class="pub-card">
+            <div class="pub-media contain">
+              <img src="images/hippo_overview.png" alt="HIPPo overview">
+              <div class="pub-media-hover">
+                <img src="images/hippo.gif" alt="HIPPo animated demo">
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta-top">
+                <span class="venue-badge">IEEE RA-L 2025</span>
+                <span class="venue-note">ICRA 2026 presentation</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://hippope.github.io/">
+                  HIPPo: Harnessing Image-to-3D Priors for Model-free Zero-shot 6D Pose Estimation
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <a href="https://yorklyb.github.io/">Yibo Liu*</a>,
+                <strong>Zhaodong Jiang*</strong>,
+                <a href="https://binbin-xu.github.io/">Binbin Xu</a>,
+                <a href="https://guilewu.github.io/">Guile Wu</a>,
+                <a href="https://scholar.google.com/citations?user=P4Rp5uAAAAAJ&hl=en">Yuan Ren</a>,
+                <a href="https://scholar.google.com/citations?user=SkzzXSYAAAAJ&hl=en">Tongtong Cao</a>,
+                <a href="https://scholar.google.ca/citations?user=-rCulKwAAAAJ&hl=en">Bingbing Liu</a>,
+                <a href="https://www.linkedin.com/in/rhyang6/?originalSubdomain=ca">Rui Heng Yang</a>,
+                <a href="https://aras62.github.io/">Amir Rasouli</a>,
+                <a href="https://www.yorku.ca/jjshan/PROF_SHAN.html">Jinjun Shan</a>
+              </p>
+              <p class="pub-desc">
+                A model-free framework that generates and refines 3D object meshes from a single image,
+                enabling instant zero-shot 6D pose estimation for robotics.
+              </p>
+              <div class="pub-links">
+                <a class="mini-link" href="https://hippope.github.io/">Project Page</a>
+                <a class="mini-link" href="https://arxiv.org/pdf/2502.10606">arXiv</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS ==================== -->
+      <section id="projects" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="pub-list">
+          <article class="pub-card">
+            <div class="pub-media">
+              <img src="images/granular.png" alt="Granular object manipulation benchmark">
+              <div class="pub-media-hover">
+                <img src="images/granular.gif" alt="Granular manipulation demo">
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta-top">
+                <span class="venue-badge neutral">Undergraduate Thesis</span>
+                <span class="venue-note">RVL Lab, University of Toronto &middot; 2025&ndash;2026</span>
+              </div>
+              <h3 class="pub-title">Granular Object Manipulation Benchmark</h3>
+              <p class="pub-authors">
+                <strong>Zhaodong Jiang</strong>,
+                <a href="https://www.cs.toronto.edu/~florian/">Florian Shkurti</a>
+              </p>
+              <p class="pub-desc">
+                A MuJoCo benchmark and end-to-end imitation learning pipeline (GELLO teleoperation,
+                multi-view demonstration collection, policy training, and closed-loop evaluation) for
+                contact-rich granular scooping and sweeping tasks. Stress-tested visuomotor diffusion
+                policies under controlled out-of-distribution workspace shifts and granular load variations,
+                isolating phase-ambiguity and corrective-recovery failure modes.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== EDUCATION ==================== -->
+      <section id="education" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="entry-list">
+          <article class="entry-card">
+            <div class="entry-logo">
+              <img class="logo-cmu" src="images/cmu_logo.png" alt="Carnegie Mellon University logo">
+            </div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <span class="entry-org">Carnegie Mellon University</span>
+                <span class="entry-date">Jan. 2027 &ndash; Dec. 2028</span>
+              </div>
+              <p class="entry-role">M.S. in Robotics (MSR), Robotics Institute</p>
+            </div>
+          </article>
+
+          <article class="entry-card">
+            <div class="entry-logo">
+              <img class="logo-uoft" src="images/uoft_logo.svg" alt="University of Toronto logo">
+            </div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <span class="entry-org">University of Toronto</span>
+                <span class="entry-date">Aug. 2021 &ndash; May 2026</span>
+              </div>
+              <p class="entry-role">B.A.Sc. in Engineering Science, Robotics Major &middot; GPA: 3.89 / 4.0</p>
+              <p class="entry-desc">
+                Awards: Dean's Honor List; University of Toronto Excellence Award; CoRL 2025 Travel Grant.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== EXPERIENCE ==================== -->
+      <section id="experience" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="entry-list">
+          <article class="entry-card">
+            <div class="entry-logo entry-logo-stack">
+              <img class="logo-sharpa-mark" src="images/sharpa_icon.jpg" alt="Sharpa Robotics icon">
+              <img class="logo-sharpa-word" src="images/sharpa_logo.svg" alt="Sharpa">
+            </div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <span class="entry-org">Sharpa Robotics</span>
+                <span class="entry-date">Sep. 2026 &ndash; Dec. 2026</span>
+              </div>
+              <p class="entry-role">Dexterous Manipulation Intern</p>
+              <p class="entry-desc">
+                Worked on hierarchical bimanual manipulation, RL post-training in Isaac Sim/Lab, and
+                close-range monocular 6D pose estimation for dexterous in-hand manipulation.
+              </p>
+            </div>
+          </article>
+
+          <article class="entry-card">
+            <div class="entry-logo">
+              <img class="logo-huawei" src="images/huawei_logo.svg" alt="Huawei logo">
+            </div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <span class="entry-org">Huawei Noah's Ark Lab Canada</span>
+                <span class="entry-date">May 2024 &ndash; May 2025</span>
+              </div>
+              <p class="entry-role">Embodied AI Research Intern &middot; Markham, Canada</p>
+              <p class="entry-desc">
+                Researched model-free zero-shot 6D pose estimation and 3D reconstruction using generative
+                priors (<em>UnPose</em>, <em>HIPPo</em>), with real-world Franka Panda grasping integration.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="footer">
+        <span>&copy; 2026 Frank (Zhaodong) Jiang</span>
+      </footer>
+    </main>
+
+    <script type="text/javascript">
+      (function () {
+        // Avatar tap-to-toggle on touch / non-hover devices
+        var el = document.getElementById('profile_container');
+        if (el) {
+          var toggleAvatar = function () {
+            var active = el.classList.toggle('is-active');
+            el.setAttribute('aria-pressed', active ? 'true' : 'false');
+          };
+          el.addEventListener('click', function () {
+            if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+              toggleAvatar();
+            }
+          });
+          el.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              toggleAvatar();
+            }
+          });
+        }
+
+        // Light / Dark theme toggle with localStorage persistence & aria state
+        var root = document.documentElement;
+        var btn = document.getElementById('theme_toggle');
+        if (btn) {
+          btn.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false');
+          btn.addEventListener('click', function () {
+            var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            btn.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+            try {
+              localStorage.setItem('theme', next);
+            } catch (err) {}
+          });
+        }
+      })();
+    </script>
   </body>
 </html>
