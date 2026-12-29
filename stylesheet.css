@@ -293,11 +293,11 @@ html[data-theme="dark"] .icon-moon {
   width: 224px;
 }
 
-.profile-container {
-  width: 224px;
-  height: 268px;
+[data-preview] {
+  appearance: none;
+  display: block;
+  padding: 0;
   position: relative;
-  border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--border);
   cursor: pointer;
@@ -305,12 +305,22 @@ html[data-theme="dark"] .icon-moon {
   background: var(--subtle);
 }
 
-.profile-hover {
+.profile-container {
+  width: 224px;
+  height: 268px;
+  border-radius: 14px;
+}
+
+.preview {
   position: absolute;
   inset: 0;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.28s ease;
+  transition: opacity 0.22s ease;
+}
+
+.profile-container .preview {
+  transition-duration: 0.28s;
 }
 
 .profile-container img {
@@ -321,12 +331,13 @@ html[data-theme="dark"] .icon-moon {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .profile-container:hover .profile-hover {
+  .profile-container:hover .preview.is-ready,
+  .pub-card:hover .preview.is-ready {
     opacity: 1;
   }
 }
 
-.profile-container.is-active .profile-hover {
+[aria-pressed="true"] .preview.is-ready {
   opacity: 1;
 }
 
@@ -388,11 +399,7 @@ html[data-theme="dark"] .icon-moon {
   flex: 0 0 192px;
   width: 192px;
   height: 128px;
-  position: relative;
   border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--subtle);
 }
 
 .pub-media img {
@@ -407,16 +414,8 @@ html[data-theme="dark"] .icon-moon {
   padding: 5px;
 }
 
-.pub-media-hover {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  transition: opacity 0.22s ease;
+.pub-media .preview {
   background: #ffffff;
-}
-
-.pub-card:hover .pub-media-hover {
-  opacity: 1;
 }
 
 .pub-body {

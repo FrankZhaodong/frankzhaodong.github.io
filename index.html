@@ -98,12 +98,12 @@
         </div>
 
         <div class="hero-photo">
-          <div class="profile-container" id="profile_container" role="button" tabindex="0" aria-label="Toggle illustrated avatar" aria-pressed="false">
-            <div class="profile-hover">
-              <img alt="Illustrated avatar of Frank Jiang" src="images/profile_ghibli127.png">
-            </div>
-            <img alt="Portrait of Frank Jiang" src="images/profile.jpg">
-          </div>
+          <button class="profile-container" id="profile_container" type="button" aria-label="Toggle illustrated avatar"
+                  aria-pressed="false" data-preview="images/optimized/profile_ghibli127.webp">
+            <img alt="Portrait of Frank Jiang" src="images/optimized/profile-512.webp"
+                 srcset="images/optimized/profile-336.webp 336w, images/optimized/profile-512.webp 512w"
+                 sizes="(max-width: 680px) 164px, 224px" fetchpriority="high" width="512" height="644">
+          </button>
         </div>
       </section>
 
@@ -115,12 +115,15 @@
         </div>
         <div class="pub-list">
           <article class="pub-card">
-            <div class="pub-media contain">
-              <img src="images/unpose_overview.png" alt="UnPose overview">
-              <div class="pub-media-hover">
-                <img src="images/unpose.jpg" alt="UnPose qualitative result">
-              </div>
-            </div>
+            <button class="pub-media contain" type="button" aria-label="Toggle UnPose qualitative result"
+                    aria-pressed="false" data-preview="images/optimized/unpose.webp">
+              <img src="images/optimized/unpose_overview-1080.webp" alt="UnPose overview"
+                   srcset="images/optimized/unpose_overview-480.webp 480w,
+                           images/optimized/unpose_overview-720.webp 720w,
+                           images/optimized/unpose_overview-1080.webp 1080w"
+                   sizes="(max-width: 680px) calc(100vw - 48px), 180px"
+                   loading="lazy" decoding="async" width="1080" height="503">
+            </button>
             <div class="pub-body">
               <div class="pub-meta-top">
                 <span class="venue-badge">CoRL 2025</span>
@@ -151,12 +154,15 @@
           </article>
 
           <article class="pub-card">
-            <div class="pub-media contain">
-              <img src="images/hippo_overview.png" alt="HIPPo overview">
-              <div class="pub-media-hover">
-                <img src="images/hippo.gif" alt="HIPPo animated demo">
-              </div>
-            </div>
+            <button class="pub-media contain" type="button" aria-label="Toggle HIPPo animated demo"
+                    aria-pressed="false" data-preview="images/optimized/hippo-demo.webp">
+              <img src="images/optimized/hippo_overview-1080.webp" alt="HIPPo overview"
+                   srcset="images/optimized/hippo_overview-480.webp 480w,
+                           images/optimized/hippo_overview-720.webp 720w,
+                           images/optimized/hippo_overview-1080.webp 1080w"
+                   sizes="(max-width: 680px) calc(100vw - 48px), 180px"
+                   loading="lazy" decoding="async" width="1080" height="342">
+            </button>
             <div class="pub-body">
               <div class="pub-meta-top">
                 <span class="venue-badge">IEEE RA-L 2025</span>
@@ -199,12 +205,11 @@
         </div>
         <div class="pub-list">
           <article class="pub-card">
-            <div class="pub-media">
-              <img src="images/granular.png" alt="Granular object manipulation benchmark">
-              <div class="pub-media-hover">
-                <img src="images/granular.gif" alt="Granular manipulation demo">
-              </div>
-            </div>
+            <button class="pub-media" type="button" aria-label="Toggle granular manipulation demo"
+                    aria-pressed="false" data-preview="images/optimized/granular-demo.webp">
+              <img src="images/optimized/granular.webp" alt="Granular object manipulation benchmark"
+                   loading="lazy" decoding="async" width="640" height="480">
+            </button>
             <div class="pub-body">
               <div class="pub-meta-top">
                 <span class="venue-badge neutral">Undergraduate Thesis</span>
@@ -235,7 +240,7 @@
         <div class="entry-list">
           <article class="entry-card">
             <div class="entry-logo">
-              <img class="logo-cmu" src="images/cmu_logo.png" alt="Carnegie Mellon University logo">
+              <img class="logo-cmu" src="images/optimized/cmu_logo.webp" alt="Carnegie Mellon University logo" loading="lazy" decoding="async">
             </div>
             <div class="entry-body">
               <div class="entry-top">
@@ -248,7 +253,7 @@
 
           <article class="entry-card">
             <div class="entry-logo">
-              <img class="logo-uoft" src="images/uoft_logo.svg" alt="University of Toronto logo">
+              <img class="logo-uoft" src="images/optimized/uoft_logo.webp" alt="University of Toronto logo" loading="lazy" decoding="async">
             </div>
             <div class="entry-body">
               <div class="entry-top">
@@ -272,8 +277,8 @@
         <div class="entry-list">
           <article class="entry-card">
             <div class="entry-logo entry-logo-stack">
-              <img class="logo-sharpa-mark" src="images/sharpa_icon.jpg" alt="Sharpa Robotics icon">
-              <img class="logo-sharpa-word" src="images/sharpa_logo.svg" alt="Sharpa">
+              <img class="logo-sharpa-mark" src="images/sharpa_icon.jpg" alt="Sharpa Robotics icon" loading="lazy" decoding="async">
+              <img class="logo-sharpa-word" src="images/sharpa_logo.svg" alt="Sharpa" loading="lazy" decoding="async" width="122" height="24">
             </div>
             <div class="entry-body">
               <div class="entry-top">
@@ -290,7 +295,7 @@
 
           <article class="entry-card">
             <div class="entry-logo">
-              <img class="logo-huawei" src="images/huawei_logo.svg" alt="Huawei logo">
+              <img class="logo-huawei" src="images/optimized/huawei_logo.webp" alt="Huawei logo" loading="lazy" decoding="async" width="168" height="171">
             </div>
             <div class="entry-body">
               <div class="entry-top">
@@ -315,25 +320,38 @@
 
     <script type="text/javascript">
       (function () {
-        // Avatar tap-to-toggle on touch / non-hover devices
-        var el = document.getElementById('profile_container');
-        if (el) {
-          var toggleAvatar = function () {
-            var active = el.classList.toggle('is-active');
-            el.setAttribute('aria-pressed', active ? 'true' : 'false');
-          };
-          el.addEventListener('click', function () {
-            if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-              toggleAvatar();
-            }
+        // Fetch previews only on intent. Keep the cover visible until the preview loads.
+        var canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+        document.querySelectorAll('[data-preview]').forEach(function (button) {
+          var target = button.closest('.pub-card') || button;
+          var preview;
+
+          function loadPreview() {
+            if (preview) return;
+            preview = new Image();
+            preview.alt = '';
+            preview.className = 'preview';
+            preview.onload = function () { preview.classList.add('is-ready'); };
+            preview.onerror = function () {
+              preview.remove();
+              preview = null;
+              button.setAttribute('aria-pressed', 'false');
+            };
+            button.appendChild(preview);
+            preview.src = button.dataset.preview;
+          }
+
+          target.addEventListener('pointerenter', function (event) {
+            if (canHover.matches && event.pointerType !== 'touch') loadPreview();
           });
-          el.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              toggleAvatar();
-            }
+          button.addEventListener('click', function (event) {
+            // Mouse users already see the preview on hover. Allow taps and keyboard clicks.
+            if (canHover.matches && event.detail && event.pointerType !== 'touch') return;
+            var active = button.getAttribute('aria-pressed') !== 'true';
+            button.setAttribute('aria-pressed', String(active));
+            if (active) loadPreview();
           });
-        }
+        });
 
         // Light / Dark theme toggle with localStorage persistence & aria state
         var root = document.documentElement;
